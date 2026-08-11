@@ -5,7 +5,7 @@ import { ApiResponse } from "../utils/ApiResponse.js";
 import { asyncHandler } from "../utils/asyncHandler.js";
 import { Video } from "../models/video.model.js";
 
-const getPlaylistBYId = asyncHandler(async (req, res) => {
+const getPlaylistById = asyncHandler(async (req, res) => {
   const { playlistId } = req.params;
 
   if (!isValidObjectId(playlistId)) {
@@ -175,7 +175,7 @@ const removeVideoFromPlaylist = asyncHandler(async (req, res) => {
 
   return res
     .status(200)
-    .json(new ApiResponse(200, updatePlaylist, "Video removed from playlist"));
+    .json(new ApiResponse(200, updatedPlaylist, "Video removed from playlist"));
 });
 
 const createPlaylist = asyncHandler(async (req, res) => {
@@ -261,9 +261,11 @@ const updatePlaylist = asyncHandler(async (req, res) => {
 });
 
 export {
-  getPlaylistBYId,
+  getPlaylistById,
   getUserPlaylists,
   createPlaylist,
   deletePlaylist,
   updatePlaylist,
+  addVideoToPlaylist,
+  removeVideoFromPlaylist,
 };
