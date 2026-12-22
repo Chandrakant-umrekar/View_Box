@@ -18,8 +18,8 @@ A YouTube-inspired backend API built with **Node.js**, **Express.js**, **MongoDB
 
 ## Database Schema
 
-![ViewBox Database Diagram](./db-diagram.svg)
-*(Export your diagram from drawDB as a PNG/SVG and place it at `./db-diagram.svg`)*
+![ViewBox Database Diagram](./db-diagram.png)
+
 
 ### Collections Overview
 
